@@ -63,3 +63,4 @@ Uso cap e connect vertex per "chiudere" la mensola, dopodchè con l'utilizzo del
 ![](https://github.com/LuciaRatti/labmod17_ex3/blob/master/img/tutorial/Tutorial%20vasca/Schermata%202018-02-18%20alle%2016.40.17.png)
 
 Applicando turbosmooth, questo è il risultato ottenuto
+![](https://github.com/LuciaRatti/labmod17_ex3/blob/master/img/tutorial/Tutorial%20vasca/Schermata%202018-02-20%20alle%2001.03.57.png)
